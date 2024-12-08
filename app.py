@@ -2,6 +2,8 @@ from flask import Flask, render_template, request, jsonify
 from sklearn.cluster import KMeans
 import pandas as pd
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Sample Dataset
